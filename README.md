@@ -11,7 +11,7 @@
 ### 👨🏻‍💻 About Me
 
 - 💼 I’m currently a **Senior Engineer at Samsung**
-- 🧠 I specialize in **Machine Learning** — turning coffee into algorithms and teaching machines to solve complex problems!
+- 🧠 I specialize in **Machine Learning**  turning coffee into algorithms and teaching machines to solve complex problems!
 - 🎾 When I am not working, you can find me **playing sports** or catching up on my fitness!
 - 💻 I love tinkering with new technologies and **sometimes I code** in my free time to build cool stuff.
 - 📫 How to reach me: Connect with me on LinkedIn!
